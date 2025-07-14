@@ -1,0 +1,4 @@
+==Overview==
+C++ is object-oriented C.
+==History==
+So there was a language called BCPL, which was combined with SMALGOL to make B, which was updated into New B (NB), which was renamed to C, which had the ++ (increment) operator, and putting that together with the naming convention of adding + to a name for a premium/updated version yielded C++.
