@@ -1,4 +1,4 @@
-- [[Python|.py]]
-- [[C Plus Plus|.cpp]]
-- [[JavaScript|.js]]
-- [[Common Lisp|.lisp]]
+* [[Python|.py]]
+* [[C Plus Plus|.cpp]]
+* [[JavaScript|.js]]
+* [[Common Lisp|.lisp]]
