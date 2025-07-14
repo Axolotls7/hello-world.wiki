@@ -1,7 +1,6 @@
-# Python
-## Overview
+# Overview
 Python is a programming language.
-## Example
+# Example
 ```python
 # This is a python program!
 print("Hello, World!")
