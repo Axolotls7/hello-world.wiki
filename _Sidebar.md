@@ -1,4 +1,4 @@
-- [.py](Python-Home)
+- [.py](Python)
 - .cpp
 - .js
 - .lisp
