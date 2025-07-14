@@ -1,1 +1,0 @@
-[HOME](https://github.com/Axolotls7/hello-world/wiki) - [PYTHON](Python)
