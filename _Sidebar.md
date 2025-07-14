@@ -1,4 +1,0 @@
-- [.py](Python)
-- [.cpp](C++)
-- [.js](JavaScript)
-- [.lisp](Common%20Lisp)
