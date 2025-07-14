@@ -1,4 +1,4 @@
-# Welcome to the Hello World wiki!\
+# Welcome to the Hello World wiki!
 Current languages:
 - Python (\*.py)
 - C++ (\*.cpp)
