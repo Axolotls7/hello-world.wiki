@@ -1,0 +1,3 @@
+==Overview==
+JavaScript (JS) is a programming language<sup>[citation&nbsp;needed]</sup>
+It can be used for web pages.
